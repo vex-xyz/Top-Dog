@@ -17,6 +17,7 @@
   --shadow:0 6px 20px rgba(29,59,49,.08)
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:500 16.5px/1.5 Nunito,system-ui,sans-serif;
 padding-bottom:calc(var(--tab) + 16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
